@@ -12,7 +12,7 @@
   <section class="wrap agenda-week-list" id="weekly-agenda" aria-live="polite"></section>
 </main>
 <footer class="site-footer"><div class="wrap footer-grid"><p><strong>2026-2 Global Engineer</strong><br>Instructor: Yoh</p><p>Fall 2026 · Tuesdays<br>9/29–1/12</p><p><a href="projects.html">Mid-term + final</a><br><a href="resources.html">Reading & viewing</a></p></div></footer>
-<script src="assets/make-submissions-config.js?v=week6-materials-2"></script><script src="assets/i18n.js?v=week9-home-20261123"></script><script src="assets/site.js?v=separate-assessments-1"></script><script src="assets/course-editor.js?v=manual-4"></script><script>
+<script src="assets/make-submissions-config.js?v=week6-materials-2"></script><script src="assets/i18n.js?v=week10-home-20261130"></script><script src="assets/site.js?v=separate-assessments-1"></script><script src="assets/course-editor.js?v=manual-4"></script><script>
 (() => {
   const weekFiles = [
     '01-global-engineer.md', '02-global-engineering-atlas.md', '03-gis-data-public-service.md', '04-human-centered-ui-ux.md',
@@ -249,7 +249,7 @@
       list.append(article);
       const detail = article.querySelector('.agenda-week-detail');
       if (detail) {
-        const expanded = planning || week.week === Number(location.hash.match(/^#week-(\d+)$/)?.[1] || 7);
+        const expanded = planning || week.week === Number(location.hash.match(/^#week-(\d+)$/)?.[1] || 10);
         detail.hidden = !expanded;
         detail.id = `week-${week.week}-content`;
         const toggle = document.createElement('button');

@@ -4,6 +4,16 @@
 // matching Japanese value here. Layout and language-switching code stay fixed.
 window.COURSE_TRANSLATIONS = {
   ja: {
+    "Week 10 · December 1": "第10週 · 12月1日",
+    "Open Week 10": "第10週を開く",
+    "Student-led mid-term sessions + installation studio": "学生主導の中間セッションと期末制作",
+    "Two student-led sessions, with questions and dialogue. Use the remaining time to test one interaction from your final installation and gather feedback.": "学生が導く二つのセッションで、問いと対話を深めます。残りの時間は期末作品の体験を一つ試し、フィードバックを集めましょう。",
+    "Mid-term requirements →": "中間課題の要件 →",
+    "Presentation schedule →": "発表日程 →",
+    "Final installation requirements →": "期末制作の要件 →",
+    "[Presentation schedule](midterm-signup.html)": "[発表日程](midterm-signup.html)",
+    "[Final installation requirements](projects.html#final)": "[期末制作の要件](projects.html#final)",
+
     "Week 9 · November 24": "第9週 · 11月24日",
     "Open Week 9": "第9週を開く",
     "GIS, the UN & humanitarian work · Kana Kudo": "GIS・国連・人道支援 · Kana Kudo",

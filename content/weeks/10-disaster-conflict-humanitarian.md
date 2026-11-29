@@ -17,6 +17,10 @@ Two more students lead individual 30-minute inquiries. How does engineering chan
 
 Presenters C and D: submit visual material, at least three credible sources, and your facilitation plan by 23:59 JST on November 30. [Mid-term requirements](projects.html#midterm).
 
+[Presentation schedule](midterm-signup.html)
+
+[Final installation requirements](projects.html#final)
+
 ## Participatory Class Activity
 
 Participate, question the evidence, and give each presenter useful feedback. Then test one interaction from your installation.
