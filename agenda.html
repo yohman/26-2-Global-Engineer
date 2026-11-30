@@ -12,7 +12,7 @@
   <section class="wrap agenda-week-list" id="weekly-agenda" aria-live="polite"></section>
 </main>
 <footer class="site-footer"><div class="wrap footer-grid"><p><strong>2026-2 Global Engineer</strong><br>Instructor: Yoh</p><p>Fall 2026 · Tuesdays<br>9/29–1/12</p><p><a href="projects.html">Mid-term + final</a><br><a href="resources.html">Reading & viewing</a></p></div></footer>
-<script src="assets/make-submissions-config.js?v=week6-materials-2"></script><script src="assets/i18n.js?v=week10-home-20261130"></script><script src="assets/site.js?v=separate-assessments-1"></script><script src="assets/course-editor.js?v=manual-4"></script><script>
+<script src="assets/make-submissions-config.js?v=week6-materials-2"></script><script src="assets/i18n.js?v=moriumi-renya-alesha-20261201"></script><script src="assets/site.js?v=separate-assessments-1"></script><script src="assets/course-editor.js?v=manual-4"></script><script>
 (() => {
   const weekFiles = [
     '01-global-engineer.md', '02-global-engineering-atlas.md', '03-gis-data-public-service.md', '04-human-centered-ui-ux.md',
@@ -83,6 +83,13 @@
     section.append(grid); target.append(section);
   };
   const scheduleFor = week => {
+    if (week.week === 10) return [
+      ['00–10', 'Today’s sessions', 'Moriumi and Renya lead the class.'],
+      ['10–40', 'Moriumi’s session', 'Presentation, participation, and dialogue.'],
+      ['40–70', 'Renya’s session', 'Presentation, participation, and dialogue.'],
+      ['70–90', 'Installation studio', 'Test one interaction and gather feedback.'],
+      ['90–100', 'Alesha’s assignment', 'One small thing: make, test, improve, and imagine how it could grow.']
+    ];
     if (week.week === 8) return [
       ['00–30', 'Kairu’s session', 'Student-led presentation, participation, and dialogue.'],
       ['30–80', 'Let’s get to know the UN', 'Yoh’s story, the UN quiz, and discussion.'],
@@ -243,6 +250,7 @@
         if (week.make_id && formUrl) { const link = document.createElement('a'); link.className = 'button agenda-make-button'; link.href = formUrl; link.target = '_blank'; link.rel = 'noopener'; link.textContent = 'SUBMIT / UPDATE YOUR MAKE'; homework.append(link); }
         work.append(homework); detail.append(work);
         if (week.week === 8) homework.querySelector('header h3').textContent=t('A GIS decision to discuss with Kana');
+        if (week.week === 10) homework.querySelector('header h3').textContent=t('One small thing — for Alesha’s visit');
         if (week.week === 7) { const frame=document.createElement('iframe'); frame.src='midterm-signup.html?lang='+document.documentElement.lang; frame.title=t('Mid-term signup and schedule'); frame.loading='lazy'; frame.style.cssText='width:100%;height:1050px;border:0;margin-top:1rem'; homework.append(frame); }
         article.append(detail);
       }

@@ -2,20 +2,22 @@
 week: 10
 date: 2026-12-01
 publish_at: 2026-11-30T00:00:00+09:00
-title: 学生主導セッション C・D
-subtitle: Mid-term sessions C & D
+title: Moriumi・Renyaの担当授業
+subtitle: Moriumi + Renya · mid-term sessions
 kind: Mid-term · student-led
-lead: Students C + D
+lead: Moriumi + Renya
 make_id: make10
 ---
 
 ## Overview / Big Question
 
-Two more students lead individual 30-minute inquiries. How does engineering change when we listen to people in different places?
+Moriumi and Renya each lead a 30-minute session, including participation and dialogue.
 
 ## Lecture
 
-Presenters C and D: submit visual material, at least three credible sources, and your facilitation plan by 23:59 JST on November 30. [Mid-term requirements](projects.html#midterm).
+Moriumi presents first, followed by Renya. Begin in English, share your evidence, and lead the class in a conversation.
+
+[Mid-term requirements](projects.html#midterm)
 
 [Presentation schedule](midterm-signup.html)
 
@@ -27,8 +29,21 @@ Participate, question the evidence, and give each presenter useful feedback. The
 
 ## MAKE
 
-Document your installation test and the change it suggests. Presenters reflect on their session within one week.
+**One small thing — for Alesha’s visit.** Use any AI tool or agent you choose to make something that solves a small problem for someone. It can be simple. Make one thing work well.
+
+## Homework
+
+### Requirements
+
+- **One thing:** make a prototype and give it a simple name.
+- **One test:** let someone else try it; observe what they do and need.
+- **One improvement:** revise it using what you learned.
+- **One bigger possibility:** show how this small thing could grow.
+
+**Due December 7, 23:59 JST — the night before class.** Bring your prototype or a demonstration to share with Alesha on December 8. Be ready to explain who it helps, your tools and process, what you learned, and how it could grow. There is no fixed slide count.
+
+[Meet Alesha](guests.html#alesha-unpingco)
 
 ## Resources
 
-- [Words into Action: National Disaster Risk Assessment](https://www.undrr.org/publication/words-action-guidelines-national-disaster-risk-assessment) — UNDRR | Understand risk before response {REFERENCE}
+- [Alesha’s visit · Week 11](agenda.html#week-11) — Course agenda | December 8 {REFERENCE}

@@ -16,11 +16,13 @@ guest_id: alesha-unpingco
 
 ## Guest Preparation
 
-Bring a Japanese product or service you would adapt for another place. Name one thing that must change.
+Bring your “one small thing” prototype or demonstration. Be ready to discuss the problem, who it helps, your workflow, the test, your improvement, and how it could grow.
+
+[Assignment details · Week 10](agenda.html#week-10)
 
 ## In Class
 
-Japan → World: selected student prototypes receive a guest critique.
+Share your small prototypes with Alesha and discuss what you learned by making, testing, and improving them.
 
 ## MAKE
 

@@ -19,7 +19,7 @@ Why do some ideas cross borders while others do not?
 
 ## Bring
 
-A Japan → World product or service prototype.
+Your “one small thing” prototype: made with AI, tested with someone, and improved once.
 
 ## Atlas Contribution
 
