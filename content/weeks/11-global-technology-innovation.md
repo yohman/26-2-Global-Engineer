@@ -24,6 +24,8 @@ Bring your “one small thing” prototype or demonstration. Be ready to discuss
 
 Share your small prototypes with Alesha and discuss what you learned by making, testing, and improving them.
 
+[View Alesha submissions](visual-stories.html?week=10)
+
 ## MAKE
 
 **Global Product Pitch.** Adapt one Japanese idea for the world: product/service concept + adaptation choices.

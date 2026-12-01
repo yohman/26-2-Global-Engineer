@@ -4,6 +4,17 @@
 // matching Japanese value here. Layout and language-switching code stay fixed.
 window.COURSE_TRANSLATIONS = {
   ja: {
+    "Alesha prototype submission": "Aleshaさんへの試作品の提出",
+    "Week 10 · Preparing for Alesha": "第10週・Aleshaさんの授業への準備",
+    "DUE · December 7, 23:59 JST": "締切：12月7日23:59（日本時間）",
+    "Submit a link to your prototype, website, online presentation, or demo recording. Enable viewing access and test the link before submitting.": "試作品、ウェブサイト、オンライン発表資料、またはデモ動画のリンクを提出してください。閲覧を許可し、提出前にリンクを確認してください。",
+    "Your name, project title, link, and notes will appear in the public class gallery. Resubmit using the same name; your latest submission for this assignment counts.": "名前・作品名・リンク・説明はクラスの公開ギャラリーに表示されます。同じ名前で再提出すると、この課題の最新の提出を採用します。",
+    "View Alesha submissions →": "Aleshaさんへの提出作品を見る →",
+    "Week 10 · One small thing for Alesha": "第10週・Aleshaさんに見せる「小さな一つ」",
+    "Who does it help? Which AI tools did you use? What did you learn from the test, what did you improve, and how could it grow? Say which parts work and which are simulated.": "誰を助ける作品ですか？使ったAIツール、テストからの気づき、改善点、その先の可能性を説明してください。動作する部分と、仮の表現の部分も示してください。",
+    "[Submit your prototype](alesha-submit.html)": "[試作品を提出](alesha-submit.html)",
+    "[View Alesha submissions](visual-stories.html?week=10)": "[Aleshaさんへの提出作品を見る](visual-stories.html?week=10)",
+
     "[Mid-term requirements](projects.html#midterm)": "[中間課題の要件](projects.html#midterm)",
     "Moriumi + Renya · mid-term sessions": "Moriumi・Renyaの担当授業",
     "Moriumi + Renya": "Moriumi・Renya",

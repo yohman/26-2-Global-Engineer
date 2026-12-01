@@ -42,6 +42,10 @@ Participate, question the evidence, and give each presenter useful feedback. The
 
 **Due December 7, 23:59 JST — the night before class.** Bring your prototype or a demonstration to share with Alesha on December 8. Be ready to explain who it helps, your tools and process, what you learned, and how it could grow. There is no fixed slide count.
 
+[Submit your prototype](alesha-submit.html)
+
+[View Alesha submissions](visual-stories.html?week=10)
+
 [Meet Alesha](guests.html#alesha-unpingco)
 
 ## Resources
