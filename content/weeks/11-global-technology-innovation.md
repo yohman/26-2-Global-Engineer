@@ -20,6 +20,10 @@ Bring your “one small thing” prototype or demonstration. Be ready to discuss
 
 [Assignment details · Week 10](agenda.html#week-10)
 
+[Submit your prototype](alesha-submit.html)
+
+[Meet Alesha](guests.html#alesha-unpingco)
+
 ## In Class
 
 Share your small prototypes with Alesha and discuss what you learned by making, testing, and improving them.

@@ -4,6 +4,13 @@
 // matching Japanese value here. Layout and language-switching code stay fixed.
 window.COURSE_TRANSLATIONS = {
   ja: {
+    "Week 11 · December 8": "第11週 · 12月8日",
+    "Open Week 11": "第11週を開く",
+    "Alesha Unpingco · global technology & innovation": "Alesha Unpingco · グローバルテクノロジーとイノベーション",
+    "Alesha joins us for a conversation about engineering, design, and working across cultures. Share your “one small thing” prototype: what you made, who it helps, and what changed after testing.": "Aleshaさんを迎え、工学、デザイン、異なる文化をつなぐ仕事について対話します。「小さな一つ」の試作品を共有し、つくったもの、誰を助けるか、テストで何が変わったかを話しましょう。",
+    "Meet Alesha →": "Aleshaさんの紹介 →",
+    "Submit your prototype →": "試作品を提出 →",
+
     "Alesha prototype submission": "Aleshaさんへの試作品の提出",
     "Week 10 · Preparing for Alesha": "第10週・Aleshaさんの授業への準備",
     "DUE · December 7, 23:59 JST": "締切：12月7日23:59（日本時間）",
