@@ -4,6 +4,14 @@
 // matching Japanese value here. Layout and language-switching code stay fixed.
 window.COURSE_TRANSLATIONS = {
   ja: {
+    'Week 12 · December 15': '第12週 · 12月15日',
+    'Mid-term session + installation studio': '中間発表・インスタレーション制作',
+    'A student-led session, then time to try each other’s installations. Bring a first testable prototype: what can a visitor do, understand, or question?': '学生主導のセッションの後は、お互いの作品を試す時間です。初期の試作品を持参してください。来場者は何を体験し、理解し、問い直せるでしょうか。',
+    'Mid-term requirements →': '中間課題の要件 →',
+    'Final installation brief →': '期末インスタレーションの要件 →',
+    'Studio milestones →': '制作スケジュール →',
+    'Open Week 12': '第12週を開く',
+
     "Week 11 · December 8": "第11週 · 12月8日",
     "Open Week 11": "第11週を開く",
     "Alesha Unpingco · global technology & innovation": "Alesha Unpingco · グローバルテクノロジーとイノベーション",
