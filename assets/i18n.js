@@ -4,13 +4,15 @@
 // matching Japanese value here. Layout and language-switching code stay fixed.
 window.COURSE_TRANSLATIONS = {
   ja: {
-    "Exhibition plan": "展示計画",
-    "Prepare a one- to two-page plan for your final exhibition, with a few images or slides showing the direction you want to take. Bring it to class on January 5, ready to share and discuss.": "期末展示の計画を1〜2ページにまとめ、目指す方向を示す画像やスライドを数点添えてください。1月5日の授業に持参し、共有して話し合います。",
-    "Explain your idea, the question it explores, and your position as a global engineer. Connect your local context to another place or perspective.": "アイデア、探究する問い、グローバルエンジニアとしての自分の立場を説明する。身近な状況を別の場所や視点につなげる。",
-    "Describe what visitors will see, do, or experience.": "来場者が何を見て、何をし、何を体験するのかを説明する。",
-    "Include a few images, sketches, references, or slides that show your direction. These can accompany the one- to two-page plan.": "方向性を示す画像、スケッチ、参考例、スライドなどを数点添える。1〜2ページの計画書とは別に添付してもよい。",
-    "Note what you need to make, the materials or tools you will use, and what you want feedback on.": "制作するもの、使う素材やツール、意見をもらいたい点を記す。",
-    "**Due: January 5, 2027.** This is a plan for discussion, not the finished installation. The exhibition and final submission are on January 12.": "**期限：2027年1月5日。** 今回は対話のための計画書です。完成作品の提出ではありません。展示と最終提出は1月12日です。",
+    "Exhibition preview poster": "展示プレビューポスター",
+    "Create a poster that previews your final installation. Let a central image show your direction, supported by minimal text, callouts, and short descriptions. Bring it to class on January 5 to share and discuss.": "期末インスタレーションを予告するポスターを制作してください。中心となる画像で方向性を示し、最小限の文章、注釈、短い説明を添えます。1月5日の授業に持参し、共有して話し合います。",
+    "Include a title and your name.": "タイトルと氏名を入れる。",
+    "Use one central image: a sketch, photo, rendering, or mockup of your proposed installation.": "構想する作品のスケッチ、写真、完成予想図、モックアップなどを、中心となる画像として配置する。",
+    "Add brief callouts showing what visitors will see, do, or experience.": "来場者が何を見て、何をし、何を体験するのかを短い注釈で示す。",
+    "State your question and global connection in a few short lines.": "探究する問いとグローバルなつながりを、数行で簡潔に示す。",
+    "Keep the poster visual: minimal text and short descriptions.": "画像を主役にし、文章は最小限に、説明は短くまとめる。",
+    "**Due: January 5, 2027.** Bring your preview poster for discussion. The exhibition and final submission are on January 12.": "**期限：2027年1月5日。** 対話のためのプレビューポスターを持参してください。展示と最終提出は1月12日です。",
+
     "[Final installation requirements](projects.html#final)": "[期末インスタレーションの要件](projects.html#final)",
 
     "Two student presentations, followed by a review of the final installation and a class dialogue.": "学生2人の発表の後、期末インスタレーションの要件を確認し、全員で対話します。",

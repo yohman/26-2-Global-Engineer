@@ -23,18 +23,19 @@ Final installation dialogue: What is your question? How does it connect places a
 
 ## MAKE
 
-Prepare a one- to two-page plan for your final exhibition, with a few images or slides showing the direction you want to take. Bring it to class on January 5, ready to share and discuss.
+Create a poster that previews your final installation. Let a central image show your direction, supported by minimal text, callouts, and short descriptions. Bring it to class on January 5 to share and discuss.
 
 ## Homework
 
 ### Requirements
 
-- Explain your idea, the question it explores, and your position as a global engineer. Connect your local context to another place or perspective.
-- Describe what visitors will see, do, or experience.
-- Include a few images, sketches, references, or slides that show your direction. These can accompany the one- to two-page plan.
-- Note what you need to make, the materials or tools you will use, and what you want feedback on.
+- Include a title and your name.
+- Use one central image: a sketch, photo, rendering, or mockup of your proposed installation.
+- Add brief callouts showing what visitors will see, do, or experience.
+- State your question and global connection in a few short lines.
+- Keep the poster visual: minimal text and short descriptions.
 
-**Due: January 5, 2027.** This is a plan for discussion, not the finished installation. The exhibition and final submission are on January 12.
+**Due: January 5, 2027.** Bring your preview poster for discussion. The exhibition and final submission are on January 12.
 
 [Final installation requirements](projects.html#final)
 
