@@ -2,24 +2,24 @@
 week: 12
 date: 2026-12-15
 publish_at: 2026-12-14T00:00:00+09:00
-title: 学生主導セッション E・制作スタジオ
-subtitle: Mid-term session E + installation studio
+title: 学生発表・期末インスタレーションの対話
+subtitle: Student presentations + final installation dialogue
 kind: Mid-term + Studio
-lead: Student E + everyone
+lead: Two student presenters + everyone
 make_id: make12
 ---
 
 ## Overview / Big Question
 
-Our fifth student leads a 30-minute inquiry. Then everyone brings their global engineering position into a testable installation.
+Two student presentations, followed by a review of the final installation and a class dialogue.
 
 ## Lecture
 
-Presenter E: submit visual material, at least three credible sources, and your facilitation plan by 23:59 JST on December 14. Everyone: bring a testable installation prototype. [Project brief](projects.html).
+Two students each lead a 30-minute presentation and discussion. Then we review the [final installation requirements](projects.html#final) and [milestones](projects.html#milestones): studio critique on January 5, exhibition and final submission on January 12.
 
 ## Participatory Class Activity
 
-Join the final mid-term session, then try each other's prototypes. What can a visitor do, understand, or question in three to five minutes?
+Final installation dialogue: What is your question? How does it connect places and perspectives? What will visitors experience? Share your idea or prototype, and discuss what to test next.
 
 ## MAKE
 

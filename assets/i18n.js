@@ -4,6 +4,15 @@
 // matching Japanese value here. Layout and language-switching code stay fixed.
 window.COURSE_TRANSLATIONS = {
   ja: {
+    "Two student presentations, followed by a review of the final installation and a class dialogue.": "学生2人の発表の後、期末インスタレーションの要件を確認し、全員で対話します。",
+    "Student presentations + final installation dialogue": "学生発表・期末インスタレーションの対話",
+    "Final installation review": "期末インスタレーションの確認",
+    "Requirements, deliverables, and January dates.": "要件、提出物、1月の日程を確認。",
+    "Final installation dialogue": "期末インスタレーションについて対話",
+    "Share ideas, questions, and next steps.": "アイデア、疑問、次に試すことを共有。",
+    "Two students each lead a 30-minute presentation and discussion. Then we review the [final installation requirements](projects.html#final) and [milestones](projects.html#milestones): studio critique on January 5, exhibition and final submission on January 12.": "学生2人がそれぞれ30分の発表と対話を進めます。その後、[期末インスタレーションの要件](projects.html#final)と[制作日程](projects.html#milestones)を確認します。1月5日は講評、1月12日は展示と最終提出です。",
+    "Final installation dialogue: What is your question? How does it connect places and perspectives? What will visitors experience? Share your idea or prototype, and discuss what to test next.": "期末制作について対話します。どんな問いを扱うのか。場所や視点をどうつなぐのか。来場者は何を体験するのか。アイデアや試作品を共有し、次に試すことを話し合いましょう。",
+
     'Week 12 · December 15': '第12週 · 12月15日',
     'Mid-term session + installation studio': '中間発表・インスタレーション制作',
     'A student-led session, then time to try each other’s installations. Bring a first testable prototype: what can a visitor do, understand, or question?': '学生主導のセッションの後は、お互いの作品を試す時間です。初期の試作品を持参してください。来場者は何を体験し、理解し、問い直せるでしょうか。',
