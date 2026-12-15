@@ -4,6 +4,15 @@
 // matching Japanese value here. Layout and language-switching code stay fixed.
 window.COURSE_TRANSLATIONS = {
   ja: {
+    "Exhibition plan": "展示計画",
+    "Prepare a one- to two-page plan for your final exhibition, with a few images or slides showing the direction you want to take. Bring it to class on January 5, ready to share and discuss.": "期末展示の計画を1〜2ページにまとめ、目指す方向を示す画像やスライドを数点添えてください。1月5日の授業に持参し、共有して話し合います。",
+    "Explain your idea, the question it explores, and your position as a global engineer. Connect your local context to another place or perspective.": "アイデア、探究する問い、グローバルエンジニアとしての自分の立場を説明する。身近な状況を別の場所や視点につなげる。",
+    "Describe what visitors will see, do, or experience.": "来場者が何を見て、何をし、何を体験するのかを説明する。",
+    "Include a few images, sketches, references, or slides that show your direction. These can accompany the one- to two-page plan.": "方向性を示す画像、スケッチ、参考例、スライドなどを数点添える。1〜2ページの計画書とは別に添付してもよい。",
+    "Note what you need to make, the materials or tools you will use, and what you want feedback on.": "制作するもの、使う素材やツール、意見をもらいたい点を記す。",
+    "**Due: January 5, 2027.** This is a plan for discussion, not the finished installation. The exhibition and final submission are on January 12.": "**期限：2027年1月5日。** 今回は対話のための計画書です。完成作品の提出ではありません。展示と最終提出は1月12日です。",
+    "[Final installation requirements](projects.html#final)": "[期末インスタレーションの要件](projects.html#final)",
+
     "Two student presentations, followed by a review of the final installation and a class dialogue.": "学生2人の発表の後、期末インスタレーションの要件を確認し、全員で対話します。",
     "Student presentations + final installation dialogue": "学生発表・期末インスタレーションの対話",
     "Final installation review": "期末インスタレーションの確認",

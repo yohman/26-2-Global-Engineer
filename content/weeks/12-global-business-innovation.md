@@ -23,11 +23,20 @@ Final installation dialogue: What is your question? How does it connect places a
 
 ## MAKE
 
-**Installation v1.** Bring question + research + position + interaction. This is a milestone; the final installation is due in Week 14.
+Prepare a one- to two-page plan for your final exhibition, with a few images or slides showing the direction you want to take. Bring it to class on January 5, ready to share and discuss.
 
 ## Homework
 
-No regular class on December 22 (SDGs Forum) or December 29 (winter break). Build, test, and prepare for studio critique.
+### Requirements
+
+- Explain your idea, the question it explores, and your position as a global engineer. Connect your local context to another place or perspective.
+- Describe what visitors will see, do, or experience.
+- Include a few images, sketches, references, or slides that show your direction. These can accompany the one- to two-page plan.
+- Note what you need to make, the materials or tools you will use, and what you want feedback on.
+
+**Due: January 5, 2027.** This is a plan for discussion, not the finished installation. The exhibition and final submission are on January 12.
+
+[Final installation requirements](projects.html#final)
 
 ## Resources
 
