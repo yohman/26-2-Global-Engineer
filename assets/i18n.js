@@ -4,6 +4,11 @@
 // matching Japanese value here. Layout and language-switching code stay fixed.
 window.COURSE_TRANSLATIONS = {
   ja: {
+    'December 22 · SDGs Forum': '12月22日 · SDGsフォーラム',
+    'No regular class this week': '今週は通常授業がありません',
+    'December 29 is winter break. We meet again on January 5. Bring a poster that shows what visitors will experience at your installation. Use one central image and a few short callouts.': '12月29日は冬休みです。次回の授業は1月5日です。展示で来場者が何を体験できるか、メインの画像1点と短い注釈で伝えるポスターを持参してください。',
+    'Poster requirements': 'ポスターの要件',
+    'January 5 · Exhibition preview poster →': '1月5日 · 展示プレビューポスター →',
     "Exhibition preview poster": "展示プレビューポスター",
     "Create a poster that previews your final installation. Let a central image show your direction, supported by minimal text, callouts, and short descriptions. Bring it to class on January 5 to share and discuss.": "期末インスタレーションを予告するポスターを制作してください。中心となる画像で方向性を示し、最小限の文章、注釈、短い説明を添えます。1月5日の授業に持参し、共有して話し合います。",
     "Include a title and your name.": "タイトルと氏名を入れる。",
