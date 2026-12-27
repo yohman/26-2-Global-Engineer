@@ -4,9 +4,9 @@
 // matching Japanese value here. Layout and language-switching code stay fixed.
 window.COURSE_TRANSLATIONS = {
   ja: {
-    'December 22 · SDGs Forum': '12月22日 · SDGsフォーラム',
+    'December 29 · Winter break': '12月29日 · 冬休み',
     'No regular class this week': '今週は通常授業がありません',
-    'December 29 is winter break. We meet again on January 5. Bring a poster that shows what visitors will experience at your installation. Use one central image and a few short callouts.': '12月29日は冬休みです。次回の授業は1月5日です。展示で来場者が何を体験できるか、メインの画像1点と短い注釈で伝えるポスターを持参してください。',
+    'Bring your exhibition preview poster to class on January 5. Use one central image and a few short callouts to show what visitors will see or do.': '1月5日の授業に展示プレビューポスターを持参してください。メインの画像1点と短い注釈で、来場者が何を見て、何を体験できるかを伝えましょう。',
     'Poster requirements': 'ポスターの要件',
     'January 5 · Exhibition preview poster →': '1月5日 · 展示プレビューポスター →',
     "Exhibition preview poster": "展示プレビューポスター",
@@ -1002,7 +1002,7 @@ window.COURSE_TRANSLATIONS = {
     'A product must change with its place.': '製品は、届ける場所に応じて変わる必要があります。',
     '¥50M / three years: adapt one Japanese product for a destination market.': '5,000万円 / 3年間：日本の製品を一つ選び、対象市場に適応させます。',
     'Installation v1: question + research + position + interaction.': 'インスタレーションv1：問い + リサーチ + 立場 + 参加体験。',
-    'No regular class on December 22 (SDGs Forum) or December 29 (winter break).': '12月22日（SDGsフォーラム）と12月29日（冬季休暇）は通常授業を行いません。',
+    'No class on December 29. Bring your poster when we meet again on January 5.': '12月29日は冬休みです。次回の1月5日の授業にポスターを持参してください。',
     'A prototype invites a better conversation than a slide deck.': 'プロトタイプは、スライド以上に豊かな対話を生みます。',
     'Five rotations: + something strong / ? something unclear / → something to change.': '5つの講評ローテーション：+ 良い点 / ? 不明な点 / → 変える点。',
     'Revise, build, and prepare the public-facing installation.': '修正し、制作し、一般に向けたインスタレーションを完成させます。',
